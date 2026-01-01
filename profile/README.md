@@ -138,7 +138,7 @@ Chaska, MN 55318
 
 <div align="center">
 
-**E&M Consulting, Inc. - All Rights Reserved** © 2025
+**E&M Consulting, Inc. - All Rights Reserved** © 2026
 
 *Building partnerships that last, one project at a time.* 🦢
 
